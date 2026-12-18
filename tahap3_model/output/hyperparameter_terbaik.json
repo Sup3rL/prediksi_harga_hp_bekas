@@ -1,0 +1,70 @@
+[
+ {
+  "model":"Random Forest",
+  "fitur":"Spesifikasi saja",
+  "params":{
+   "n_estimators":300,
+   "min_samples_leaf":1,
+   "max_features":0.5,
+   "max_depth":30
+  }
+ },
+ {
+  "model":"Gradient Boosting",
+  "fitur":"Spesifikasi saja",
+  "params":{
+   "subsample":0.85,
+   "n_estimators":1000,
+   "min_samples_leaf":3,
+   "max_depth":4,
+   "learning_rate":0.02
+  }
+ },
+ {
+  "model":"XGBoost",
+  "fitur":"Spesifikasi saja",
+  "params":{
+   "subsample":1.0,
+   "reg_lambda":0.5,
+   "reg_alpha":0.1,
+   "n_estimators":700,
+   "max_depth":6,
+   "learning_rate":0.02,
+   "colsample_bytree":0.8
+  }
+ },
+ {
+  "model":"Random Forest",
+  "fitur":"Spesifikasi + Kondisi",
+  "params":{
+   "n_estimators":300,
+   "min_samples_leaf":1,
+   "max_features":0.5,
+   "max_depth":30
+  }
+ },
+ {
+  "model":"Gradient Boosting",
+  "fitur":"Spesifikasi + Kondisi",
+  "params":{
+   "subsample":0.85,
+   "n_estimators":700,
+   "min_samples_leaf":3,
+   "max_depth":3,
+   "learning_rate":0.05
+  }
+ },
+ {
+  "model":"XGBoost",
+  "fitur":"Spesifikasi + Kondisi",
+  "params":{
+   "subsample":0.85,
+   "reg_lambda":1,
+   "reg_alpha":0.1,
+   "n_estimators":200,
+   "max_depth":6,
+   "learning_rate":0.05,
+   "colsample_bytree":0.6
+  }
+ }
+]

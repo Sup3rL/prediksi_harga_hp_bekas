@@ -1,0 +1,82 @@
+{
+ "n_total": 1402,
+ "n_train": 1121,
+ "n_test": 281,
+ "model_terbaik": "XGBoost",
+ "MAE": 931008.5625,
+ "RMSE": 2016882.1211682155,
+ "R2": 0.8708688616752625,
+ "MAPE_pct": 22.44725970666427,
+ "urutan_model_MAE": [
+  "XGBoost",
+  "Gradient Boosting",
+  "Random Forest"
+ ],
+ "kontribusi_kondisi": [
+  {
+   "model": "Random Forest",
+   "turun_MAE_pct": -14.587830404004423,
+   "turun_RMSE_pct": -12.489069882584031,
+   "CI95_dMAE": "[Rp-301.716 ; Rp4.099]",
+   "P_kondisi_lebih_baik": 0.0315
+  },
+  {
+   "model": "Gradient Boosting",
+   "turun_MAE_pct": -3.9777049326081984,
+   "turun_RMSE_pct": -8.273818638630006,
+   "CI95_dMAE": "[Rp-151.748 ; Rp66.342]",
+   "P_kondisi_lebih_baik": 0.2425
+  },
+  {
+   "model": "XGBoost",
+   "turun_MAE_pct": -0.3066340753908933,
+   "turun_RMSE_pct": -2.9288249804056403,
+   "CI95_dMAE": "[Rp-108.769 ; Rp89.359]",
+   "P_kondisi_lebih_baik": 0.464
+  }
+ ],
+ "strategi_bh_terbaik": "drop",
+ "lc_penurunan_MAE_2_titik_terakhir_jt": 0.06904644999999987,
+ "top10_fitur": [
+  [
+   "prosesor_tier",
+   "Spesifikasi"
+  ],
+  [
+   "usia_bulan",
+   "Spesifikasi"
+  ],
+  [
+   "merek",
+   "Spesifikasi"
+  ],
+  [
+   "storage_gb",
+   "Spesifikasi"
+  ],
+  [
+   "ram_gb",
+   "Spesifikasi"
+  ],
+  [
+   "kamera_mp",
+   "Spesifikasi"
+  ],
+  [
+   "layar_inch",
+   "Spesifikasi"
+  ],
+  [
+   "status_garansi",
+   "Kondisi fisik"
+  ],
+  [
+   "baterai_mah",
+   "Spesifikasi"
+  ],
+  [
+   "provinsi",
+   "Lokasi"
+  ]
+ ]
+}
