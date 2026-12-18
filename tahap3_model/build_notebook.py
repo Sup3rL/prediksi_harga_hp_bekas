@@ -205,6 +205,12 @@ bk = H[H.fitur == "Spesifikasi + Kondisi"].sort_values("MAE").iloc[0]
 BEST = (bk.model, "Spesifikasi + Kondisi"); yp = pred[BEST]
 print("Model terbaik:", BEST[0], "| MAE", rp(bk.MAE), "| R2", round(bk.R2, 3))
 joblib.dump(best[BEST], OUT / "model_terbaik.joblib")
+# simpan keenam model agar bisa dipilih di prediksi.py
+KODE = {"Random Forest": "rf", "Gradient Boosting": "gb", "XGBoost": "xgb",
+        "Spesifikasi saja": "spek", "Spesifikasi + Kondisi": "lengkap"}
+(OUT / "model").mkdir(exist_ok=True)
+for (nama, fs), m in best.items():
+    joblib.dump(m, OUT / "model" / f"{KODE[nama]}_{KODE[fs]}.joblib")
 
 fig, ax = plt.subplots(figsize=(5, 5))
 ax.scatter(y_te / 1e6, yp / 1e6, s=12, alpha=0.6, color="#2b6cb0")
